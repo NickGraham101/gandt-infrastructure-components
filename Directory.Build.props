@@ -1,0 +1,11 @@
+<Project>
+  <!-- NuGet audit: check direct and transitive packages; high and critical advisories fail restore/build.
+       Low and moderate (NU1901, NU1902) stay warnings. To accept an advisory, add a NuGetAuditSuppress item
+       (advisory URL as Include) with a comment giving the reason. NuGetAuditSuppress needs NuGet 6.11+
+       (.NET SDK 8.0.400+); on older SDKs use NoWarn="NU1903" on the PackageReference instead. -->
+  <PropertyGroup>
+    <NuGetAudit>true</NuGetAudit>
+    <NuGetAuditMode>all</NuGetAuditMode>
+    <WarningsAsErrors>$(WarningsAsErrors);NU1903;NU1904</WarningsAsErrors>
+  </PropertyGroup>
+</Project>
